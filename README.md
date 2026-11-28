@@ -36,6 +36,8 @@
 
 ## Скачать
 
+Этот репозиторий содержит описание и ссылки на готовые сборки Marcus. Об ошибках и предложениях можно написать в [Issues](https://github.com/vincere-mori/marcus/issues).
+
 | Платформа | Файл |
 | --- | --- |
 | Windows | [Setup .exe](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Windows-x64-Setup.exe) / [MSI](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Windows-x64.msi) |
@@ -63,6 +65,8 @@ Marcus - приложение с одной мыслью на день. Без �
 <a id="english-version"></a>
 
 ## English version
+
+This repository hosts Marcus releases. Use [Issues](https://github.com/vincere-mori/marcus/issues) to report bugs or suggest features.
 
 Marcus is a quiet daily quote app for people who want one short thought instead of another noisy feed.
 
