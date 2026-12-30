@@ -1,100 +1,69 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/vincere-mori/marcus/gh-pages/icons/icon-512.png" alt="Marcus app icon" width="128" />
-
-  <h1>Marcus</h1>
-
-  <p><strong>quiet daily quotes for desktop, mobile and web</strong></p>
-  <p><em>путь - и есть ответ</em></p>
-
-  <p>
-    <a href="https://vincere-mori.github.io/marcus/">
-      <img src="https://img.shields.io/badge/open%20web%20app-1f6feb?style=for-the-badge&logo=githubpages&logoColor=white" alt="open web app" />
-    </a>
-    <a href="https://github.com/vincere-mori/marcus/releases/latest">
-      <img src="https://img.shields.io/badge/download-latest-181717?style=for-the-badge&logo=github&logoColor=white" alt="download latest" />
-    </a>
-    <a href="https://www.rustore.ru/catalog/app/com.vinceremori.marcus">
-      <img src="https://img.shields.io/badge/RuStore-0077FF?style=for-the-badge&logo=rustore&logoColor=white" alt="RuStore" />
-    </a>
-  </p>
-
-  <p>
-    <a href="#english-version">English version</a>
-  </p>
-</div>
+<a href="https://vincere-mori.github.io/marcus/">
+  <img src="./screenshots/cover.jpg" alt="Marcus. Цитата на день" width="100%">
+</a>
 
 <p align="center">
-  <img src="./screenshots/screenshot.png" alt="Marcus main screen" width="320" />
+  <a href="https://vincere-mori.github.io/marcus/"><b>Открыть в браузере</b></a>
+  &nbsp; / &nbsp;
+  <a href="https://www.rustore.ru/catalog/app/com.vinceremori.marcus"><b>RuStore</b></a>
+  &nbsp; / &nbsp;
+  <a href="#download">Скачать</a>
+  &nbsp; / &nbsp;
+  <a href="#english-version">English</a>
 </p>
 
+Каждый день в Marcus появляется новая цитата. Утром Маркус читает свиток, днём пьёт воду, к вечеру поднимается к развалинам. Ночь он проводит у костра.
+
 <p align="center">
-  <img src="./screenshots/screenshot-favorites.png" alt="Favorites" width="160" />
-  <img src="./screenshots/screenshot-menu.png" alt="Menu" width="160" />
-  <img src="./screenshots/screenshot-settings.png" alt="Settings" width="160" />
-  <img src="./screenshots/screenshot-support.png" alt="Support" width="160" />
+  <img src="./screenshots/morning.jpg" width="24%" alt="Утром Маркус читает свиток">
+  <img src="./screenshots/day.jpg" width="24%" alt="Днём Маркус пьёт воду">
+  <img src="./screenshots/evening.jpg" width="24%" alt="Вечером Маркус поднимается по склону">
+  <img src="./screenshots/night.jpg" width="24%" alt="Ночью Маркус греется у костра">
 </p>
+
+Пейзаж меняется в 6, 12, 18 и 22 часа по местному времени. Нажми на солнце или луну, чтобы выбрать любимую сцену. В настройках фон можно отключить.
+
+## Как найти цитату
+
+<img align="right" src="./screenshots/library.jpg" width="24%" alt="Поиск по книге Сенеки">
+
+Если помнишь только пару слов, введи их в поиске по всей библиотеке. Можно искать и по автору или книге. Например, по запросу "О краткости жизни" найдутся сразу несколько отрывков Сенеки.
+
+- В "Недавних" остаются последние 50 разных цитат. Избранное хранится отдельно на устройстве.
+- Нажми на текст, чтобы скопировать его вместе с подписью. Листать можно свайпом или стрелками на клавиатуре.
+- В меню можно переключить язык и выбрать оттенок. Чтобы подобрать цитаты по настроению, нажми на значок с ползунками.
+
+<br clear="right">
+
+<a id="download"></a>
 
 ## Скачать
 
-Этот репозиторий содержит описание и ссылки на готовые сборки Marcus. Об ошибках и предложениях можно написать в [Issues](https://github.com/vincere-mori/marcus/issues).
-
-| Платформа | Файл |
+| Платформа | Файлы |
 | --- | --- |
-| Windows | [Setup .exe](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Windows-x64-Setup.exe) / [MSI](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Windows-x64.msi) |
-| macOS | [DMG](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-macOS-universal.dmg) |
-| Linux | [AppImage](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Linux-x86_64.AppImage) / [DEB](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Linux-amd64.deb) / [RPM](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Linux-x86_64.rpm) |
-| Android | [APK](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Android.apk) |
+| Android | [RuStore](https://www.rustore.ru/catalog/app/com.vinceremori.marcus) / [APK][apk] |
+| Windows | [Установщик EXE][exe] / [MSI][msi] |
+| macOS | [DMG для Intel и Apple Silicon][dmg] |
+| Linux | [AppImage][appimage] / [DEB][deb] / [RPM][rpm] |
 
-В браузере: [vincere-mori.github.io/marcus](https://vincere-mori.github.io/marcus/)
+[Веб-версию](https://vincere-mori.github.io/marcus/) можно добавить на главный экран телефона. После первой загрузки цитаты доступны офлайн. Регистрация не нужна.
 
-## Что это
-
-Marcus - приложение с одной мыслью на день. Без ленты, аккаунтов и уведомлений ради уведомлений. Открыл, прочитал, сохранил нужное, пошел дальше.
-
-Внутри - стоики, философия, кино, военные заметки и короткие фразы, к которым хочется вернуться.
-
-## Почему удобно
-
-- работает как PWA в браузере
-- есть desktop сборки для Windows, macOS и Linux
-- есть Android APK
-- избранное хранит важные цитаты под рукой
-- темы и категории не мешают главному экрану
-- после первого запуска можно пользоваться офлайн
+[Все версии](https://github.com/vincere-mori/marcus/releases) / [Сообщить об ошибке](https://github.com/vincere-mori/marcus/issues)
 
 <a id="english-version"></a>
 
-## English version
+## English
 
-This repository hosts Marcus releases. Use [Issues](https://github.com/vincere-mori/marcus/issues) to report bugs or suggest features.
+Marcus opens with a quote each day. Tap the text to copy it with its source, or tap the bookmark to keep it. If you skipped a line you liked, Recent holds the last 50 different quotes you read. Search by phrase, author or book title.
 
-Marcus is a quiet daily quote app for people who want one short thought instead of another noisy feed.
+Switch between Russian and English, choose one of four scenes or follow your local time, or turn the landscape off. Favorites stay on your device. The [web app](https://vincere-mori.github.io/marcus/) works offline after the first visit.
 
-It brings together stoicism, philosophy, cinema, military notes and short lines worth returning to. Open it, read one quote, save what matters and move on.
+[Android][apk] / [Windows][exe] / [macOS][dmg] / [Linux][appimage] / [All downloads](https://github.com/vincere-mori/marcus/releases/latest)
 
-## Download
-
-| Platform | Build |
-| --- | --- |
-| Windows | [Setup .exe](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Windows-x64-Setup.exe) / [MSI](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Windows-x64.msi) |
-| macOS | [DMG](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-macOS-universal.dmg) |
-| Linux | [AppImage](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Linux-x86_64.AppImage) / [DEB](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Linux-amd64.deb) / [RPM](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Linux-x86_64.rpm) |
-| Android | [APK](https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Android.apk) |
-
-Web app: [vincere-mori.github.io/marcus](https://vincere-mori.github.io/marcus/)
-
-## Features
-
-- daily quote
-- random next quote
-- favorites
-- visual themes
-- quote categories
-- Russian and English interface
-- offline mode after the first launch
-
-## Links
-
-- [Releases](https://github.com/vincere-mori/marcus/releases/latest)
-- [Repository](https://github.com/vincere-mori/marcus)
-- [Author](https://github.com/vincere-mori)
+[apk]: https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Android.apk
+[exe]: https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Windows-x64-Setup.exe
+[msi]: https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Windows-x64.msi
+[dmg]: https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-macOS-universal.dmg
+[appimage]: https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Linux-x86_64.AppImage
+[deb]: https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Linux-amd64.deb
+[rpm]: https://github.com/vincere-mori/marcus/releases/latest/download/Marcus-Linux-x86_64.rpm
